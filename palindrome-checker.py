@@ -12,6 +12,13 @@ def is_palindrome(num):
     return original_num == reversed_num
 
 # Example usage:
-print(is_palindrome(121))  # Output: True
-print(is_palindrome(-121))  # Output: False
-print(is_palindrome(123))   # Output: False
+# print(is_palindrome(121))  # Output: True
+# print(is_palindrome(-121))  # Output: False
+# print(is_palindrome(123))   # Output: False
+
+
+num = 1234
+new_str = str(num)
+str3 = int(new_str)
+print(type(str3))
+print(new_str[::-1])
